@@ -1,0 +1,34 @@
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #d05ac8;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  font-family: sans-serif;
+}
+input, select, button {
+  margin: 10px 0;
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+#report {
+  margin-top: 20px;
+  background: #e9ecef;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+#reportChart {
+  margin-top: 30px;
+}
+body{
+  background: #141334;
+}
